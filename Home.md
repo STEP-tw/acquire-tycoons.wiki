@@ -1,1 +1,1 @@
-Welcome to the acquire-tycoons wiki!
+## Welcome to the acquire-tycoons wiki!
