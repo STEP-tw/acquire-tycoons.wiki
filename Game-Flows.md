@@ -2,6 +2,12 @@
 -------------
 [[images/game_flow.png | ALT GameFlow]]
 
+***
+
 [[images/setup_game.png | ALT SetupGame]]
 
+***
+
 [[images/Merging.png | ALT Merging]]
+
+***
