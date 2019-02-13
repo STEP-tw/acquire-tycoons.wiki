@@ -1,7 +1,7 @@
 **Acquire**
 #[[Home|Home]]
 #[[How to Play|How_to_Play]]
-#[[Game Flow|Game_Flow]]
+#[[Game Flow|Game Flows]]
 #[[User Journey|User_Journey]]
 #[[Mock_up|Mock_Up]]
 #[[Contributors|Contributors]]
