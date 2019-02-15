@@ -3,5 +3,5 @@
 #[[How to Play|How_to_Play]]
 #[[Game Flow|Game Flows]]
 #[[User Journey|User_Journey]]
-#[[Mock_up|Mock_up]]
+#[[Mock_up|Mockups]]
 #[[Contributors|Contributors]]
