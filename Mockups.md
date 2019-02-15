@@ -1,27 +1,27 @@
 ### Host game, Join game and starting screen
 
-[[images/mockups/mockup1.jpg | ALT mockup1]]
+[[images/mockups/mockup_1.jpg | ALT mockup_1]]
 
 ### Establish corporation and buy stocks
 
-[[images/mockups/mockup2.jpg | ALT mockup2]]
+[[images/mockups/mockup_2.jpg | ALT mockup_2]]
 
 ### Gets a new tile at the end of turn
 
-[[images/mockups/mockup3.jpg | ALT mockup3]]
+[[images/mockups/mockup_3.jpg | ALT mockup_3]]
 
 ### Activity log and pop-up at merging
 
-[[images/mockups/mockup4.jpg | ALT mockup4]]
+[[images/mockups/mockup_4.jpg | ALT mockup_4]]
 
 ### Pop-ups if the corporations are the same time while merging
 
-[[images/mockups/mockup5.jpg | ALT mockup5]]
+[[images/mockups/mockup_5.jpg | ALT mockup_5]]
 
 ### winner declaration pop-up
 
-[[images/mockups/mockup6.jpg | ALT mockup6]]
+[[images/mockups/mockup_6.jpg | ALT mockup_6]]
 
 ### Sample board at middle of game
 
-[[images/mockups/mockup7.jpg | ALT mockup7]]
+[[images/mockups/mockup_7.jpg | ALT mockup_7]]
